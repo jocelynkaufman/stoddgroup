@@ -107,7 +107,7 @@ Topics queued for weekly auto-articles. The weekly routine picks the TOP uncheck
 - **Search intent**: informational
 - **Volume gut-check**: med
 - **Competitor coverage gap**:
-  - https://listwithclever.com/real-estate-blog/best-time-to-sell-a-home-in-utah/ — misses: Wasatch Front vs. St. George seasonality; names June but conflicts with other sources
+  - https://listwithclever.com/real-estate-blog/best-time-to-sell-a-home-in-utah/ — misses: Salt Lake Valley vs. Park City/Heber (ski-season) seasonality; names June but conflicts with other sources
   - https://www.homelight.com/blog/best-time-to-sell-a-house-in-utah/ — misses: list-ready countdown timeline; national template applied to Utah
   - https://www.houzeo.com/blog/?p=157249 — misses: snow / school-calendar framing; no DOM-per-month graph for 2026
 - **PAA questions**:
@@ -120,7 +120,7 @@ Topics queued for weekly auto-articles. The weekly routine picks the TOP uncheck
 - **Tags**: selling, home-prep
 - **Audience**: sellers
 - **Compliance exposure**: none — cite data sources, no guarantees
-- **Angle**: Days on market by month (~32 in May vs. ~71 in January), price vs. speed tradeoffs, the low-competition case for winter listings, a list-ready timeline working back from a spring date, and how St. George's season differs.
+- **Angle**: Days on market by month (~32 in May vs. ~71 in January), price vs. speed tradeoffs, the low-competition case for winter listings, a list-ready timeline working back from a spring date, and how the Park City and Heber ski-season market differs.
 - **Why it ranks**: Second seller topic in the queue; publishing in winter catches spring sellers while they plan.
 
 ### 6. 1031 Exchanges in Utah: Rules, Timelines, and Trading Up Without the Tax Bill
