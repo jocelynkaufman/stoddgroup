@@ -8,30 +8,7 @@ Topics queued for weekly auto-articles. The weekly routine picks the TOP uncheck
 
 ## Queue (next to publish, top first)
 
-### 1. Utah Housing Market Forecast 2027: Prices, Inventory, and Rates
-- **Proposal type**: NEW
-- **Primary keyword**: utah housing market 2027
-- **Secondary keywords / LSI variants**: utah home price forecast 2027, salt lake real estate forecast, utah real estate predictions, utah housing inventory 2027, wasatch front housing outlook, utah mortgage rates 2027
-- **Search intent**: informational
-- **Volume gut-check**: med (peaks Dec–Feb)
-- **Competitor coverage gap**:
-  - https://www.noradarealestate.com/blog/what-new-forecasts-say-about-the-utah-housing-market-from-2025-to-2027/ — misses: Wasatch-Front-agent perspective; aggregates third-party data without 2026 ground-truth figures
-  - https://www.kuer.org/business-economy/2026-01-07/utahs-housing-market-is-expected-to-be-running-in-place-in-2026 — misses: 2027 outlook (anchored to 2026); no buyer/seller tactics
-  - https://www.axios.com/local/salt-lake-city/2025/12/08/salt-lake-housing-market-2026-forecast — misses: 2027 projections; stale as of 2026-11-25 (one-year-old forecast still ranks top 10)
-- **PAA questions**:
-  1. "Will Utah home prices drop in 2027?"
-  2. "What is the Utah housing market forecast for 2027?"
-  3. "Is Utah still a good place to buy a house?"
-  4. "When will housing prices drop in Utah?"
-  5. "Will Salt Lake City be a hot spot to buy a home?"
-- **Cluster back-link candidates**: trends-in-the-utah-housing-market-navigating-current-real-estate-dynamics, the-impact-of-tech-boom-on-utahs-housing-market-what-you-need-to-know, top-areas-to-invest-in-utah-real-estate-an-in-depth-market-analysis
-- **Tags**: market-updates, buying
-- **Audience**: all
-- **Compliance exposure**: none — attribute every forecast; no predictions of our own
-- **Angle**: Summarize the Gardner Policy Institute / James Wood outlook (~$572K average), Salt Lake Board of Realtors projection (~$560K median), and ~4% appreciation estimates, plus inventory +6.5% YoY and median sold price -3.4%. DATED: best published by early January; pull the latest Wood/UAR numbers at write time.
-- **Why it ranks**: Forecast searches spike in January and current results are a year old.
-
-### 2. Utah Down Payment Assistance in 2027: UHC FirstHome, Score, and County Programs Compared
+### 1. Utah Down Payment Assistance in 2027: UHC FirstHome, Score, and County Programs Compared
 - **Proposal type**: NEW
 - **Primary keyword**: utah down payment assistance
 - **Secondary keywords / LSI variants**: uhc firsthome program, utah housing corporation dpa second, utah first time home buyer grants, salt lake county dpa, utah county home purchase plus, provo loan to own
@@ -54,7 +31,7 @@ Topics queued for weekly auto-articles. The weekly routine picks the TOP uncheck
 - **Angle**: UHC FirstHome, Score, and HomeAgain; the state's $20K 0% new-construction loan (homes ≤$450K, repaid on sale); Utah County Loan to Own and Provo Home Purchase Plus (up to $40K); Davis County ($7.5K); Salt Lake Board of Realtors grants.
 - **Why it ranks**: Biggest first-time-buyer gap on the site — no article covers UHC — with strong volume and high intent.
 
-### 3. Seller Closing Costs in Utah: What You'll Actually Net at Closing
+### 2. Seller Closing Costs in Utah: What You'll Actually Net at Closing
 - **Proposal type**: NEW
 - **Primary keyword**: seller closing costs utah
 - **Secondary keywords / LSI variants**: utah net sheet, how much do sellers pay at closing utah, utah title insurance seller, utah realtor commission 2026, utah seller concessions, utah no transfer tax
@@ -77,7 +54,7 @@ Topics queued for weekly auto-articles. The weekly routine picks the TOP uncheck
 - **Angle**: Line-by-line net sheet on a ~$530K home (current state median): no Utah transfer tax, owner's title policy, escrow splits under the REPC, buyer-agent compensation, concessions in today's price-cut market, and prorated taxes and HOA dues.
 - **Why it ranks**: High-intent seller query where the top results are lead-gen; fills the site's thinnest content area.
 
-### 4. Moving to Utah from California: Where Californians Buy and What Changes
+### 3. Moving to Utah from California: Where Californians Buy and What Changes
 - **Proposal type**: NEW
 - **Primary keyword**: moving to utah from california
 - **Secondary keywords / LSI variants**: california to utah relocation, utah vs california cost of living, utah flat income tax vs california, buying a house in utah from out of state, best utah cities for californians, utah property tax vs california
@@ -100,7 +77,7 @@ Topics queued for weekly auto-articles. The weekly routine picks the TOP uncheck
 - **Angle**: Price-per-square-foot comparisons, Utah's flat income tax vs. California brackets, lower salaries, lower property taxes, winter driving and water rights, common landing spots (Lehi, Draper, Park City), and a remote-purchase checklist.
 - **Why it ranks**: California is the top relocation source and the site has no out-of-state relocation content.
 
-### 5. When Is the Best Time to Sell a House in Utah? Month-by-Month Data
+### 4. When Is the Best Time to Sell a House in Utah? Month-by-Month Data
 - **Proposal type**: NEW
 - **Primary keyword**: best time to sell a house in utah
 - **Secondary keywords / LSI variants**: when to list my house utah, utah home selling season, utah spring real estate market, salt lake days on market by month, utah winter home sale, pre-listing timeline utah
@@ -123,7 +100,7 @@ Topics queued for weekly auto-articles. The weekly routine picks the TOP uncheck
 - **Angle**: Days on market by month (~32 in May vs. ~71 in January), price vs. speed tradeoffs, the low-competition case for winter listings, a list-ready timeline working back from a spring date, and how the Park City and Heber ski-season market differs.
 - **Why it ranks**: Second seller topic in the queue; publishing in winter catches spring sellers while they plan.
 
-### 6. 1031 Exchanges in Utah: Rules, Timelines, and Trading Up Without the Tax Bill
+### 5. 1031 Exchanges in Utah: Rules, Timelines, and Trading Up Without the Tax Bill
 - **Proposal type**: NEW
 - **Primary keyword**: 1031 exchange utah
 - **Secondary keywords / LSI variants**: utah qualified intermediary, 45 day identification period, like kind exchange utah, deferred capital gains utah, 180 day replacement rule, converting house hack to 1031
@@ -146,7 +123,7 @@ Topics queued for weekly auto-articles. The weekly routine picks the TOP uncheck
 - **Angle**: 45/180-day deadlines, qualified intermediaries, equal-or-greater value and debt replacement, Utah's flat income tax on undeferred gains, converting a house hack into a 1031, and identification strategies in a thin market.
 - **Why it ranks**: The site has many investor articles but no 1031 guide; an agent-written version beats facilitator boilerplate.
 
-### 7. Assumable FHA and VA Loans in Utah: How to Take Over a 3% Mortgage
+### 6. Assumable FHA and VA Loans in Utah: How to Take Over a 3% Mortgage
 - **Proposal type**: NEW
 - **Primary keyword**: assumable mortgage utah
 - **Secondary keywords / LSI variants**: assumable va loan utah, fha loan assumption utah, how to assume a mortgage, utah 3 percent mortgage takeover, mortgage assumption process, utah assumable homes mls
@@ -169,7 +146,7 @@ Topics queued for weekly auto-articles. The weekly routine picks the TOP uncheck
 - **Angle**: Where assumable loans cluster (Davis/Weber near Hill AFB, 2020-22 originations), finding them in MLS remarks, the 45-90 day servicer approval, the VA entitlement catch, and covering the equity gap with cash or a second loan.
 - **Why it ranks**: Low volume but very high intent while rates stay elevated, and good answers are scarce.
 
-### 8. Downsizing in Holladay, Utah: Single-Level Homes, 55+ Communities, and the Real Cost
+### 7. Downsizing in Holladay, Utah: Single-Level Homes, 55+ Communities, and the Real Cost
 - **Proposal type**: NEW
 - **Primary keyword**: downsizing holladay utah
 - **Secondary keywords / LSI variants**: single level homes holladay, rambler homes salt lake county, holladay 55 plus community, sell house and buy smaller utah, holladay cost of living, cottonwood heights single level homes
@@ -191,7 +168,7 @@ Topics queued for weekly auto-articles. The weekly routine picks the TOP uncheck
 - **Angle**: Holladay's downsizing stock (single-level ramblers, townhomes, condos), healthcare and canyon access, nearby HOPA-qualified 55+ communities (Millcreek, South Jordan), selling first vs. buying first (bridge-loan options), and the equity math of moving down within Salt Lake County.
 - **Why it ranks**: Downsizing owners are a high-equity local audience, and no top result covers Holladay's single-level housing stock.
 
-### 9. Rent vs Buy in Utah 2027: The Break-Even Math by County
+### 8. Rent vs Buy in Utah 2027: The Break-Even Math by County
 - **Proposal type**: UPDATE: refresh `the-ultimate-guide-to-renting-vs-buying-a-home-in-utah`
 - **Primary keyword**: rent vs buy utah
 - **Secondary keywords / LSI variants**: is it cheaper to rent or buy in salt lake city, utah price to rent ratio, rent vs buy calculator utah, break even years buying a home utah, salt lake rent 2026, utah primary residential exemption
@@ -213,7 +190,7 @@ Topics queued for weekly auto-articles. The weekly routine picks the TOP uncheck
 - **Angle**: Rebuild the 2023 numbered list as a break-even framework: start from Bankrate/KSL's ~$1,680 rent vs. ~$3,197 payment, then layer principal paydown, appreciation scenarios, the 45% exemption, and down payment assistance, by county.
 - **Why it ranks**: Current results are a news headline and automated calculators; none shows the break-even math.
 
-### 10. Home Inspection Cost in Utah: What It Covers and How to Negotiate Repairs
+### 9. Home Inspection Cost in Utah: What It Covers and How to Negotiate Repairs
 - **Proposal type**: NEW
 - **Primary keyword**: home inspection cost utah
 - **Secondary keywords / LSI variants**: utah due diligence deadline, sewer scope inspection utah, radon test add-on, repair request utah repc, seller credit vs repairs, how to choose a home inspector utah
@@ -236,7 +213,7 @@ Topics queued for weekly auto-articles. The weekly routine picks the TOP uncheck
 - **Angle**: Typical cost ($325–$525), core inspection plus Utah add-ons (radon, sewer scope), vetting an inspector (confirm Utah licensing status at write time), and the repair-request vs. credit vs. cancel decision before the Due Diligence Deadline. Note the 2026 REPC revision.
 - **Why it ranks**: Ranking pages stop at price; none walks through the REPC repair negotiation.
 
-### 11. Should I Sell or Rent My House in Utah? The Math, the Tax Clock, and the Landlord Checklist
+### 10. Should I Sell or Rent My House in Utah? The Math, the Tax Clock, and the Landlord Checklist
 - **Proposal type**: NEW
 - **Primary keyword**: should i sell or rent my house utah
 - **Secondary keywords / LSI variants**: rent out my house instead of selling, section 121 three year rule, utah rental license, property management fees utah, keep low mortgage rate rental, hoa rental cap utah
@@ -258,7 +235,7 @@ Topics queued for weekly auto-articles. The weekly routine picks the TOP uncheck
 - **Angle**: Sell-vs-keep worksheet (rent vs. PITI, management fees, reserves, value of a low rate), the Section 121 two-of-five-year rule and how renting past three years ends the exclusion, plus rental licenses and HOA caps. Qualified throughout: talk to your CPA.
 - **Why it ranks**: High-intent query where the only Utah result skips the capital-gains rules that decide it.
 
-### 12. How to Screen Tenants in Utah: Legal Criteria, Fair Housing, and a Written Policy
+### 11. How to Screen Tenants in Utah: Legal Criteria, Fair Housing, and a Written Policy
 - **Proposal type**: UPDATE: refresh `how-to-find-good-tenants` (keep slug)
 - **Primary keyword**: how to screen tenants in utah
 - **Secondary keywords / LSI variants**: utah tenant screening laws, rental application utah, fair housing tenant screening, adverse action notice, written screening criteria, utah security deposit law
@@ -280,7 +257,7 @@ Topics queued for weekly auto-articles. The weekly routine picks the TOP uncheck
 - **Angle**: Written criteria on income, credit, and rental history applied identically to every applicant; FCRA adverse-action letters; why blanket criminal-record bans carry risk; Utah deposit rules. "Talk to a Utah attorney." Verify current HUD guidance at write time.
 - **Why it ranks**: Ranking pages are vendors and tenant-advocacy sites; no agent-written compliant how-to exists.
 
-### 13. Utah County vs Salt Lake County: Prices, Commutes, and Housing Stock Compared
+### 12. Utah County vs Salt Lake County: Prices, Commutes, and Housing Stock Compared
 - **Proposal type**: NEW
 - **Primary keyword**: utah county vs salt lake county
 - **Secondary keywords / LSI variants**: lehi vs draper, utah county home prices, salt lake county property tax, silicon slopes commute, frontrunner commute, new construction utah county
@@ -306,6 +283,7 @@ Topics queued for weekly auto-articles. The weekly routine picks the TOP uncheck
 
 _Entries move here after the weekly routine publishes them._
 
+- [x] 2026-12-01 - Utah Housing Market 2027 Forecast: Prices, Inventory, and Rates
 - [x] 2026-11-23 - Radon Testing When Buying a Utah Home: Timing, Cost, and Negotiating Mitigation
 - [x] 2026-11-19 - Utah's 45% Primary Residential Exemption: The New Filing Rule Every Homebuyer Needs to Know (2027)
 - [x] 2026-11-25 - REFRESHED: `/the-impact-of-tech-boom-on-utahs-housing-market-what-you-need-to-know/` (Tier 2 — FAQ + dated-neutral framing)
