@@ -146,7 +146,8 @@
         + '&utm_medium=social'
         + '&utm_campaign=linkinbio'
         + '&utm_content=stoddgroup' + code
-        + '&booking_source=stoddgroup.com';
+        + '&booking_source=stoddgroup.com'
+        + (map[src] ? '&social_platform=' + encodeURIComponent(src) : '');
     }
   })();
 
