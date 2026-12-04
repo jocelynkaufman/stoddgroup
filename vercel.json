@@ -12,6 +12,56 @@
       "permanent": false
     },
     {
+      "source": "/ig",
+      "destination": "/links/?utm_source=instagram&utm_medium=social&utm_campaign=linkinbio",
+      "permanent": false
+    },
+    {
+      "source": "/ig/",
+      "destination": "/links/?utm_source=instagram&utm_medium=social&utm_campaign=linkinbio",
+      "permanent": false
+    },
+    {
+      "source": "/tt",
+      "destination": "/links/?utm_source=tiktok&utm_medium=social&utm_campaign=linkinbio",
+      "permanent": false
+    },
+    {
+      "source": "/tt/",
+      "destination": "/links/?utm_source=tiktok&utm_medium=social&utm_campaign=linkinbio",
+      "permanent": false
+    },
+    {
+      "source": "/yt",
+      "destination": "/links/?utm_source=youtube&utm_medium=social&utm_campaign=linkinbio",
+      "permanent": false
+    },
+    {
+      "source": "/yt/",
+      "destination": "/links/?utm_source=youtube&utm_medium=social&utm_campaign=linkinbio",
+      "permanent": false
+    },
+    {
+      "source": "/fb",
+      "destination": "/links/?utm_source=facebook&utm_medium=social&utm_campaign=linkinbio",
+      "permanent": false
+    },
+    {
+      "source": "/fb/",
+      "destination": "/links/?utm_source=facebook&utm_medium=social&utm_campaign=linkinbio",
+      "permanent": false
+    },
+    {
+      "source": "/in",
+      "destination": "/links/?utm_source=linkedin&utm_medium=social&utm_campaign=linkinbio",
+      "permanent": false
+    },
+    {
+      "source": "/in/",
+      "destination": "/links/?utm_source=linkedin&utm_medium=social&utm_campaign=linkinbio",
+      "permanent": false
+    },
+    {
       "source": "/the-basics-of-real-estate-investing-for-beginners/:path*",
       "destination": "/how-to-invest-in-utah-real-estate-a-beginners-guide/",
       "permanent": true
