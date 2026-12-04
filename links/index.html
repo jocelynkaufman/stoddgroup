@@ -46,6 +46,11 @@
   .links-button { display: block; width: 100%; padding: 0.9rem 1.25rem; background: #fff; color: var(--brand-dark-green); text-align: center; text-decoration: none; border: 1.5px solid var(--brand-dark-green); border-radius: 0.75rem; font-weight: 600; font-size: 0.9375rem; margin-bottom: 0.75rem; transition: background 0.15s, color 0.15s; }
   .links-button:hover, .links-button:focus-visible { background: var(--brand-dark-green); color: #fff; }
 
+  .links-toggle { display: flex; align-items: center; justify-content: center; gap: 0.5rem; font-family: inherit; cursor: pointer; }
+  .links-toggle-icon { font-size: 0.75rem; line-height: 1; display: inline-block; }
+  .links-form-collapse { overflow: hidden; max-height: 0; transition: max-height 0.3s ease; }
+  .links-form-collapse > .links-form-card { margin-top: 0.75rem; margin-bottom: 1rem; }
+
   .links-footer { text-align: center; margin-top: 2.25rem; font-size: 0.8125rem; color: #6b7280; line-height: 1.6; }
   .links-footer p { margin: 0.5rem 0; }
   .links-footer a { color: var(--brand-dark-green); text-decoration: none; }
@@ -72,44 +77,12 @@
 
   <a id="book-call-btn" href="https://go.stoddgroup.com/widget/bookings/intro-call-stodd-group-website?utm_source=stoddgroup&amp;utm_medium=social&amp;utm_campaign=linkinbio&amp;utm_content=stoddgroupLinks&amp;booking_source=stoddgroup.com" target="_blank" rel="noopener" class="links-primary" data-link-location="links_page">Book a free strategy call</a>
 
-  <section class="links-form-card" aria-labelledby="links-form-heading">
-    <h2 id="links-form-heading" class="links-form-heading">Not ready for a call? Tell us what you're looking for</h2>
-    <iframe
-      id="inline-FNyuXbWBenEfunZ96JNZ"
-      data-src="https://go.stoddgroup.com/widget/form/FNyuXbWBenEfunZ96JNZ"
-      style="width:100%;min-height:500px;border:none;border-radius:0;display:block;background:transparent"
-      data-layout="{'id':'INLINE'}"
-      data-trigger-type="alwaysShow"
-      data-trigger-value=""
-      data-activation-type="alwaysActivated"
-      data-activation-value=""
-      data-deactivation-type="neverDeactivate"
-      data-deactivation-value=""
-      data-form-name="Stodd Group - links form"
-      data-height="500"
-      data-layout-iframe-id="inline-FNyuXbWBenEfunZ96JNZ"
-      data-form-id="FNyuXbWBenEfunZ96JNZ"
-      title="Stodd Group - links form">
-    </iframe>
-    <script>
-      // Set the GHL iframe src with the page's utm_* params + social_platform (from utm_source)
-      // in-line so the iframe loads once with the full URL. Runs synchronously on parse.
-      (function(){
-        var iframe = document.getElementById('inline-FNyuXbWBenEfunZ96JNZ');
-        if (!iframe) return;
-        var base = iframe.getAttribute('data-src');
-        var params = new URLSearchParams(location.search);
-        var qs = [];
-        ['utm_source','utm_medium','utm_campaign'].forEach(function(k){
-          var v = params.get(k);
-          if (v) qs.push(encodeURIComponent(k) + '=' + encodeURIComponent(v));
-        });
-        var src = (params.get('utm_source') || '').toLowerCase();
-        var allowed = {instagram:1, tiktok:1, youtube:1, facebook:1, linkedin:1};
-        if (allowed[src]) qs.push('social_platform=' + encodeURIComponent(src));
-        iframe.src = base + (qs.length ? '?' + qs.join('&') : '');
-      })();
-    </script>
+  <button type="button" id="toggle-message-form" class="links-button links-toggle" aria-expanded="false" aria-controls="message-form-panel">
+    <span>Not ready for a call? Send us a message</span>
+    <span class="links-toggle-icon" aria-hidden="true">▾</span>
+  </button>
+  <section id="message-form-panel" class="links-form-collapse" aria-labelledby="toggle-message-form">
+    <div class="links-form-card"></div>
   </section>
 
   <nav aria-label="Stodd Group guides">
@@ -192,6 +165,89 @@
         transport_type: 'beacon'
       });
     }, { passive: true });
+  })();
+
+  // Collapsible message form: lazy-build iframe on first expand, fire form_open once.
+  (function(){
+    var btn = document.getElementById('toggle-message-form');
+    var panel = document.getElementById('message-form-panel');
+    if (!btn || !panel) return;
+    var card = panel.querySelector('.links-form-card');
+    var icon = btn.querySelector('.links-toggle-icon');
+    var iframeInjected = false;
+    var formOpenFired = false;
+
+    function buildIframeSrc(){
+      var base = 'https://go.stoddgroup.com/widget/form/FNyuXbWBenEfunZ96JNZ';
+      var params = new URLSearchParams(location.search);
+      var qs = [];
+      ['utm_source','utm_medium','utm_campaign'].forEach(function(k){
+        var v = params.get(k);
+        if (v) qs.push(encodeURIComponent(k) + '=' + encodeURIComponent(v));
+      });
+      var src = (params.get('utm_source') || '').toLowerCase();
+      var allowed = {instagram:1, tiktok:1, youtube:1, facebook:1, linkedin:1};
+      if (allowed[src]) qs.push('social_platform=' + encodeURIComponent(src));
+      return base + (qs.length ? '?' + qs.join('&') : '');
+    }
+
+    function injectIframe(){
+      var iframe = document.createElement('iframe');
+      iframe.src = buildIframeSrc();
+      iframe.id = 'inline-FNyuXbWBenEfunZ96JNZ';
+      iframe.title = 'Stodd Group - links form';
+      iframe.setAttribute('style', 'width:100%;min-height:500px;border:none;border-radius:0;display:block;background:transparent');
+      iframe.setAttribute('data-layout', "{'id':'INLINE'}");
+      iframe.setAttribute('data-trigger-type', 'alwaysShow');
+      iframe.setAttribute('data-trigger-value', '');
+      iframe.setAttribute('data-activation-type', 'alwaysActivated');
+      iframe.setAttribute('data-activation-value', '');
+      iframe.setAttribute('data-deactivation-type', 'neverDeactivate');
+      iframe.setAttribute('data-deactivation-value', '');
+      iframe.setAttribute('data-form-name', 'Stodd Group - links form');
+      iframe.setAttribute('data-height', '500');
+      iframe.setAttribute('data-layout-iframe-id', 'inline-FNyuXbWBenEfunZ96JNZ');
+      iframe.setAttribute('data-form-id', 'FNyuXbWBenEfunZ96JNZ');
+      card.appendChild(iframe);
+    }
+
+    // Release the max-height cap once the open transition finishes,
+    // so the iframe can grow freely as the form loads.
+    panel.addEventListener('transitionend', function(e){
+      if (e.propertyName === 'max-height' && btn.getAttribute('aria-expanded') === 'true') {
+        panel.style.maxHeight = 'none';
+      }
+    });
+
+    function expand(){
+      if (!iframeInjected) { injectIframe(); iframeInjected = true; }
+      btn.setAttribute('aria-expanded', 'true');
+      if (icon) icon.textContent = '▴';
+      requestAnimationFrame(function(){
+        requestAnimationFrame(function(){
+          panel.style.maxHeight = panel.scrollHeight + 'px';
+        });
+      });
+      if (!formOpenFired && typeof window.gtag === 'function') {
+        window.gtag('event', 'form_open', { form_name: 'links', transport_type: 'beacon' });
+        formOpenFired = true;
+      }
+    }
+
+    function collapse(){
+      panel.style.maxHeight = panel.scrollHeight + 'px';
+      requestAnimationFrame(function(){
+        panel.style.maxHeight = '0';
+      });
+      btn.setAttribute('aria-expanded', 'false');
+      if (icon) icon.textContent = '▾';
+    }
+
+    btn.addEventListener('click', function(){
+      if (btn.getAttribute('aria-expanded') === 'true') collapse(); else expand();
+    });
+
+    if (location.hash === '#message') expand();
   })();
 </script>
 </body>
