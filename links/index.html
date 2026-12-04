@@ -40,8 +40,7 @@
   .links-primary { display: block; width: 100%; padding: 1rem 1.25rem; background: var(--brand-dark-green); color: #fff; text-align: center; text-decoration: none; border-radius: 0.75rem; font-weight: 700; font-size: 1rem; margin-bottom: 1.5rem; transition: background 0.15s; box-shadow: 0 6px 16px rgba(27,50,52,0.18); }
   .links-primary:hover, .links-primary:focus-visible { background: var(--brand-green); }
 
-  .links-form-card { background: #fff; border: 1px solid #e5e7eb; border-radius: 0.875rem; padding: 1.25rem; margin-bottom: 1.75rem; }
-  .links-form-heading { font-family: 'DM Sans', 'Inter', sans-serif; font-size: 1.0625rem; font-weight: 700; color: var(--brand-dark-green); margin: 0 0 0.75rem; text-align: center; line-height: 1.3; }
+  .links-form-card { background: #fff; border-radius: 0.875rem; padding: 0.75rem; margin: 0.25rem 0 0.75rem; box-shadow: 0 1px 3px rgba(27,50,52,0.06); }
 
   .links-button { display: block; width: 100%; padding: 0.9rem 1.25rem; background: #fff; color: var(--brand-dark-green); text-align: center; text-decoration: none; border: 1.5px solid var(--brand-dark-green); border-radius: 0.75rem; font-weight: 600; font-size: 0.9375rem; margin-bottom: 0.75rem; transition: background 0.15s, color 0.15s; }
   .links-button:hover, .links-button:focus-visible { background: var(--brand-dark-green); color: #fff; }
@@ -49,7 +48,7 @@
   .links-toggle { display: flex; align-items: center; justify-content: center; gap: 0.5rem; font-family: inherit; cursor: pointer; }
   .links-toggle-icon { font-size: 0.75rem; line-height: 1; display: inline-block; }
   .links-form-collapse { overflow: hidden; max-height: 0; transition: max-height 0.3s ease; }
-  .links-form-collapse > iframe { display: block; width: 100%; margin: 0 0 0.75rem; border: none; background: transparent; }
+  .links-form-collapse iframe { display: block; width: 100%; border: none; background: transparent; }
 
   .links-footer { text-align: center; margin-top: 2.25rem; font-size: 0.8125rem; color: #6b7280; line-height: 1.6; }
   .links-footer p { margin: 0.5rem 0; }
@@ -81,7 +80,9 @@
     <span>Not ready for a call? Send us a message</span>
     <span class="links-toggle-icon" aria-hidden="true">▾</span>
   </button>
-  <section id="message-form-panel" class="links-form-collapse" aria-labelledby="toggle-message-form"></section>
+  <section id="message-form-panel" class="links-form-collapse" aria-labelledby="toggle-message-form">
+    <div class="links-form-card"></div>
+  </section>
 
   <nav aria-label="Stodd Group guides">
     <a href="/rent-vs-buy/" class="links-button" data-links-click>Rent vs. buy calculator</a>
@@ -170,6 +171,7 @@
     var btn = document.getElementById('toggle-message-form');
     var panel = document.getElementById('message-form-panel');
     if (!btn || !panel) return;
+    var card = panel.querySelector('.links-form-card');
     var icon = btn.querySelector('.links-toggle-icon');
     var iframeInjected = false;
     var formOpenFired = false;
@@ -207,7 +209,7 @@
       iframe.setAttribute('data-form-id', 'FNyuXbWBenEfunZ96JNZ');
       iframe.setAttribute('data-cookie-consent', 'true');
       iframe.setAttribute('data-cookie-consent-provider', 'auto');
-      panel.appendChild(iframe);
+      card.appendChild(iframe);
     }
 
     // Release the max-height cap once the open transition finishes,
