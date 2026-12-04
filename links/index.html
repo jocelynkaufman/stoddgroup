@@ -49,7 +49,7 @@
   .links-toggle { display: flex; align-items: center; justify-content: center; gap: 0.5rem; font-family: inherit; cursor: pointer; }
   .links-toggle-icon { font-size: 0.75rem; line-height: 1; display: inline-block; }
   .links-form-collapse { overflow: hidden; max-height: 0; transition: max-height 0.3s ease; }
-  .links-form-collapse > .links-form-card { margin-top: 0.75rem; margin-bottom: 1rem; }
+  .links-form-collapse > iframe { display: block; width: 100%; margin: 0 0 0.75rem; border: none; background: transparent; }
 
   .links-footer { text-align: center; margin-top: 2.25rem; font-size: 0.8125rem; color: #6b7280; line-height: 1.6; }
   .links-footer p { margin: 0.5rem 0; }
@@ -81,9 +81,7 @@
     <span>Not ready for a call? Send us a message</span>
     <span class="links-toggle-icon" aria-hidden="true">▾</span>
   </button>
-  <section id="message-form-panel" class="links-form-collapse" aria-labelledby="toggle-message-form">
-    <div class="links-form-card"></div>
-  </section>
+  <section id="message-form-panel" class="links-form-collapse" aria-labelledby="toggle-message-form"></section>
 
   <nav aria-label="Stodd Group guides">
     <a href="/rent-vs-buy/" class="links-button" data-links-click>Rent vs. buy calculator</a>
@@ -172,7 +170,6 @@
     var btn = document.getElementById('toggle-message-form');
     var panel = document.getElementById('message-form-panel');
     if (!btn || !panel) return;
-    var card = panel.querySelector('.links-form-card');
     var icon = btn.querySelector('.links-toggle-icon');
     var iframeInjected = false;
     var formOpenFired = false;
@@ -196,7 +193,7 @@
       iframe.src = buildIframeSrc();
       iframe.id = 'inline-FNyuXbWBenEfunZ96JNZ';
       iframe.title = 'Stodd Group - links form';
-      iframe.setAttribute('style', 'width:100%;min-height:500px;border:none;border-radius:0;display:block;background:transparent');
+      iframe.setAttribute('style', 'width:100%;height:100%;border:none;border-radius:3px');
       iframe.setAttribute('data-layout', "{'id':'INLINE'}");
       iframe.setAttribute('data-trigger-type', 'alwaysShow');
       iframe.setAttribute('data-trigger-value', '');
@@ -205,10 +202,12 @@
       iframe.setAttribute('data-deactivation-type', 'neverDeactivate');
       iframe.setAttribute('data-deactivation-value', '');
       iframe.setAttribute('data-form-name', 'Stodd Group - links form');
-      iframe.setAttribute('data-height', '500');
+      iframe.setAttribute('data-height', '1063');
       iframe.setAttribute('data-layout-iframe-id', 'inline-FNyuXbWBenEfunZ96JNZ');
       iframe.setAttribute('data-form-id', 'FNyuXbWBenEfunZ96JNZ');
-      card.appendChild(iframe);
+      iframe.setAttribute('data-cookie-consent', 'true');
+      iframe.setAttribute('data-cookie-consent-provider', 'auto');
+      panel.appendChild(iframe);
     }
 
     // Release the max-height cap once the open transition finishes,
