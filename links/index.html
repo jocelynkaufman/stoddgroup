@@ -74,8 +74,42 @@
 
   <section class="links-form-card" aria-labelledby="links-form-heading">
     <h2 id="links-form-heading" class="links-form-heading">Not ready for a call? Tell us what you're looking for</h2>
-    <!-- GHL LINKS FORM EMBED GOES HERE -->
-    <div id="links-form" hidden></div>
+    <iframe
+      id="inline-FNyuXbWBenEfunZ96JNZ"
+      data-src="https://go.stoddgroup.com/widget/form/FNyuXbWBenEfunZ96JNZ"
+      style="width:100%;min-height:500px;border:none;border-radius:0;display:block;background:transparent"
+      data-layout="{'id':'INLINE'}"
+      data-trigger-type="alwaysShow"
+      data-trigger-value=""
+      data-activation-type="alwaysActivated"
+      data-activation-value=""
+      data-deactivation-type="neverDeactivate"
+      data-deactivation-value=""
+      data-form-name="Stodd Group - links form"
+      data-height="500"
+      data-layout-iframe-id="inline-FNyuXbWBenEfunZ96JNZ"
+      data-form-id="FNyuXbWBenEfunZ96JNZ"
+      title="Stodd Group - links form">
+    </iframe>
+    <script>
+      // Set the GHL iframe src with the page's utm_* params + social_platform (from utm_source)
+      // in-line so the iframe loads once with the full URL. Runs synchronously on parse.
+      (function(){
+        var iframe = document.getElementById('inline-FNyuXbWBenEfunZ96JNZ');
+        if (!iframe) return;
+        var base = iframe.getAttribute('data-src');
+        var params = new URLSearchParams(location.search);
+        var qs = [];
+        ['utm_source','utm_medium','utm_campaign'].forEach(function(k){
+          var v = params.get(k);
+          if (v) qs.push(encodeURIComponent(k) + '=' + encodeURIComponent(v));
+        });
+        var src = (params.get('utm_source') || '').toLowerCase();
+        var allowed = {instagram:1, tiktok:1, youtube:1, facebook:1, linkedin:1};
+        if (allowed[src]) qs.push('social_platform=' + encodeURIComponent(src));
+        iframe.src = base + (qs.length ? '?' + qs.join('&') : '');
+      })();
+    </script>
   </section>
 
   <nav aria-label="Stodd Group guides">
@@ -96,6 +130,8 @@
   </footer>
 </main>
 
+<script defer src="https://go.stoddgroup.com/js/form_embed.js"></script>
+
 <script>
   // Map utm_source to booking utm_content code; forward utm_* params to any future form iframe.
   (function(){
@@ -111,21 +147,6 @@
         + '&utm_campaign=linkinbio'
         + '&utm_content=stoddgroup' + code
         + '&booking_source=stoddgroup.com';
-    }
-    // Forward utm_* to the GHL form iframe once it's embedded so GHL records the platform.
-    var form = document.getElementById('links-form');
-    if (form) {
-      var frame = form.querySelector('iframe');
-      if (frame && frame.src) {
-        var fwd = [];
-        ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(function(k){
-          var v = params.get(k);
-          if (v) fwd.push(encodeURIComponent(k) + '=' + encodeURIComponent(v));
-        });
-        if (fwd.length) {
-          frame.src = frame.src + (frame.src.indexOf('?') === -1 ? '?' : '&') + fwd.join('&');
-        }
-      }
     }
   })();
 
