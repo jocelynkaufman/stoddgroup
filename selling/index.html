@@ -142,7 +142,7 @@ Free Strategy Call
 </div>
 <div style="margin-bottom:1.5rem">
 <label class="np-label" for="np-commission">Agent Commission (%)</label>
-<input type="number" value="6" step="0.1" class="np-input" id="np-commission" min="0">
+<input type="number" step="0.1" class="np-input" id="np-commission" min="0" placeholder="e.g. 5.5">
 </div>
 <div style="margin-bottom:1.5rem">
 <label class="np-label" for="np-closing">Closing Costs (%)</label>
@@ -174,7 +174,7 @@ Free Strategy Call
 </div>
 <div style="display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid rgba(255,255,255,0.2);padding-bottom:0.75rem">
 <span style="color:rgba(186,217,217,0.95)">Agent commission</span>
-<span class="text-xl font-bold" style="color:#f4a5a5" data-np-out="commission">−$33,000</span>
+<span class="text-xl font-bold" style="color:#f4a5a5" data-np-out="commission">—</span>
 </div>
 <div style="display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid rgba(255,255,255,0.2);padding-bottom:0.75rem">
 <span style="color:rgba(186,217,217,0.95)">Closing costs</span>
@@ -190,10 +190,11 @@ Free Strategy Call
 </div>
 <div style="display:flex;justify-content:space-between;align-items:baseline;padding-top:0.75rem;margin-top:0.5rem;border-top:2px solid rgba(232,168,124,0.5)">
 <span class="text-lg font-bold text-white">Net proceeds</span>
-<span class="text-3xl font-bold" style="color:#e8a87c" data-np-out="net">$508,750</span>
+<span class="text-3xl font-bold" style="color:#e8a87c" data-np-out="net">—</span>
 </div>
 </div>
 <p style="font-size:0.75rem;color:rgba(186,217,217,0.7);margin-top:1.5rem;line-height:1.6">Estimate only. Actual net depends on specific closing fees, title costs, transfer taxes, repair credits, and final negotiation.</p>
+<p style="font-size:0.75rem;color:rgba(186,217,217,0.7);margin-top:0.5rem;line-height:1.6">Commissions are negotiable and not set by law.</p>
 </div>
 </div>
 </div>
@@ -205,7 +206,9 @@ Free Strategy Call
   function fmtNeg(n){ return n>0 ? '−$'+Math.round(n).toLocaleString() : '−$0'; }
   function calc(){
     var p=parseFloat(priceInput.value)||0;
-    var c=parseFloat(document.getElementById('np-commission').value)||0;
+    var cRaw=document.getElementById('np-commission').value;
+    var cEntered=cRaw!==''&&!isNaN(parseFloat(cRaw));
+    var c=cEntered?parseFloat(cRaw):0;
     var cl=parseFloat(document.getElementById('np-closing').value)||0;
     var mort=parseFloat(document.getElementById('np-mortgage').value)||0;
     var conc=parseFloat(document.getElementById('np-concessions').value)||0;
@@ -213,11 +216,11 @@ Free Strategy Call
     var closingAmt=p*(cl/100);
     var net=p-commissionAmt-closingAmt-mort-conc;
     document.querySelector('[data-np-out="price"]').textContent=fmt(p);
-    document.querySelector('[data-np-out="commission"]').textContent=fmtNeg(commissionAmt);
+    document.querySelector('[data-np-out="commission"]').textContent=cEntered?fmtNeg(commissionAmt):'—';
     document.querySelector('[data-np-out="closing"]').textContent=fmtNeg(closingAmt);
     document.querySelector('[data-np-out="mortgage"]').textContent=fmtNeg(mort);
     document.querySelector('[data-np-out="concessions"]').textContent=fmtNeg(conc);
-    document.querySelector('[data-np-out="net"]').textContent=fmt(Math.max(net,0));
+    document.querySelector('[data-np-out="net"]').textContent=cEntered?fmt(Math.max(net,0)):'—';
   }
   slider.addEventListener('input',function(){ priceInput.value=slider.value; calc(); });
   priceInput.addEventListener('input',function(){
