@@ -8,29 +8,6 @@ Topics queued for weekly auto-articles. The weekly routine picks the TOP uncheck
 
 ## Queue (next to publish, top first)
 
-### 1. Utah Down Payment Assistance in 2027: UHC FirstHome, Score, and County Programs Compared
-- **Proposal type**: NEW
-- **Primary keyword**: utah down payment assistance
-- **Secondary keywords / LSI variants**: uhc firsthome program, utah housing corporation dpa second, utah first time home buyer grants, salt lake county dpa, utah county home purchase plus, provo loan to own
-- **Search intent**: informational (commercial edge — high buy-intent)
-- **Volume gut-check**: high
-- **Competitor coverage gap**:
-  - https://themortgagereports.com/137588/utah-down-payment-assistance-by-city — misses: how programs stack on top of UHC FirstHome; conflicting FirstHome caps ($25K vs. $27.5K) across national lender pages
-  - https://www.bankrate.com/mortgages/utah-first-time-homebuyer-assistance-programs — misses: specific monthly-payment impact math; no comparison of state $20K new-construction eligibility
-  - https://askdoss.com/down-payment-assistance-in-utah-2026/ — misses: 2026 HB 541 stall (state $20K remains new-construction only); no Utah County / Davis County / Provo Home Purchase Plus stack walkthrough
-- **PAA questions**:
-  1. "What is the Utah Housing FirstHome program?"
-  2. "How much is down payment assistance in Utah?"
-  3. "Who qualifies as a first-time home buyer in Utah?"
-  4. "Can I buy a house in Utah with no down payment?"
-  5. "Is Utah down payment assistance a loan or a grant?"
-- **Cluster back-link candidates**: top-10-tips-for-first-time-home-buyers-in-utah, first-time-home-buyers-how-to-afford-a-house-in-salt-lake-valley, understanding-primary-loans-your-key-to-buying-a-home-in-the-salt-lake-valley
-- **Tags**: first-time-buyers, financing
-- **Audience**: first-time buyers
-- **Compliance exposure**: none — "confirm current limits with UHC or a participating lender." Note: 2026 HB 541 (extend state $20K program to existing homes) stalled in committee; treat that program as new-construction only.
-- **Angle**: UHC FirstHome, Score, and HomeAgain; the state's $20K 0% new-construction loan (homes ≤$450K, repaid on sale); Utah County Loan to Own and Provo Home Purchase Plus (up to $40K); Davis County ($7.5K); Salt Lake Board of Realtors grants.
-- **Why it ranks**: Biggest first-time-buyer gap on the site — no article covers UHC — with strong volume and high intent.
-
 ### 2. Seller Closing Costs in Utah: What You'll Actually Net at Closing
 - **Proposal type**: NEW
 - **Primary keyword**: seller closing costs utah
@@ -283,6 +260,7 @@ Topics queued for weekly auto-articles. The weekly routine picks the TOP uncheck
 
 _Entries move here after the weekly routine publishes them._
 
+- [x] 2026-12-07 - Utah Down Payment Assistance in 2027: UHC FirstHome, the State $20K Loan, and County Programs Compared
 - [x] 2026-12-01 - Utah Housing Market 2027 Forecast: Prices, Inventory, and Rates
 - [x] 2026-11-23 - Radon Testing When Buying a Utah Home: Timing, Cost, and Negotiating Mitigation
 - [x] 2026-11-19 - Utah's 45% Primary Residential Exemption: The New Filing Rule Every Homebuyer Needs to Know (2027)
