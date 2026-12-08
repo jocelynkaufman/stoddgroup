@@ -16,6 +16,11 @@ Stodd Group serves a broad Utah real estate audience — buyers, sellers, first-
 
 **Your output feeds the weekly article writer.** The weekly routine has five SEO disciplines it executes on each article (keyword placement, FAQ section + FAQPage schema, reverse topic-cluster linking, `dateModified` freshness, and competitor-gap undercutting). Your proposals must pre-research the raw material for all five so the weekly writer can execute without re-doing the research.
 
+**Course pairing.** Stodd Group runs two free courses on `learn.stoddgroup.com` — a visitor creates one free account to unlock both. The weekly writer drops an inline course CTA into every article whose primary tag maps to a course. Pre-pick the pairing per topic so the writer doesn't have to guess:
+- `first-time-buyers`, `buying`, `financing` → **How to Buy Your First Home in Utah**
+- `house-hacking`, or `investing` with house-hacking subject matter → **House Hacking in Utah: Live for Less**
+- `selling`, `neighborhoods`, `relocation`, `market-updates`, `home-prep`, or non-house-hacking `investing` → `none` (the writer will swap in a soft `learn.stoddgroup.com` mention instead).
+
 **Compliance baseline — every proposed topic must be winnable under these rules:**
 
 - **Describe places, not people.** Topic titles, angles, primary keywords, and PAA questions must target market features (walkability, commute, employers, cash-flow markets, STR rules, housing stock) — not demographic groups. **Banned in the title, primary keyword, angle, PAA questions, or anywhere in the proposal:** young families, young professionals, millennials, retirees, seniors, students or missionaries as a tenant category, singles, family-friendly, safe neighborhood, good schools, excellent schools, best schools, diverse, community values, exclusive. If a candidate topic can only be framed around a banned descriptor, either re-angle it around the underlying market feature ("most walkable Utah neighborhoods" instead of "neighborhoods for young professionals") or drop it.
@@ -98,6 +103,7 @@ Then for each topic, post a block like this:
 > - **Cluster back-link candidates:** `<existing-slug-1>`, `<existing-slug-2>`, `<existing-slug-3>` *(2–3 existing Stodd Group articles the weekly writer will add contextual reverse-links in. Pick from slugs that already cover closely related topics.)*
 > - **Tags:** `<tag1>`, `<tag2>` *(first tag drives the hero image palette)*
 > - **Audience:** `first-time buyers` | `move-up buyers` | `sellers` | `investors` | `relocators` | `all`
+> - **Course pairing:** `How to Buy Your First Home in Utah` | `House Hacking in Utah: Live for Less` | `none` *(the weekly writer will drop the matching course CTA into the body above the FAQ — see the "Course CTA snippets" block in the weekly routine)*
 > - **Compliance exposure:** `none` | `tax/legal` | `city rules` | `Fair Housing` | `REALTOR code` | `health`
 > - **Angle (what the article will cover):** *(2–3 sentences, 50 words max)*
 > - **Why it ranks:** *(one sentence)*
@@ -129,6 +135,7 @@ Append each approved topic to `_automation/topic-ideas.md` at the END of the Que
 - **Cluster back-link candidates**: <existing-slug-1>, <existing-slug-2>, <existing-slug-3>
 - **Tags**: <tags>
 - **Audience**: <audience>
+- **Course pairing**: How to Buy Your First Home in Utah | House Hacking in Utah: Live for Less | none
 - **Compliance exposure**: [none | tax/legal | city rules | Fair Housing | REALTOR code | health]
 - **Angle**: [2-3 sentences, 50 words max]
 - **Why it ranks**: [one sentence]

@@ -87,11 +87,45 @@ Write the article body:
 - 1-2 outbound links to authoritative sources (`target="_blank" rel="noopener"`)
 - **Every link to the Stodd Group booking calendar MUST use this exact URL:** `https://go.stoddgroup.com/widget/bookings/intro-call-stodd-group-website?utm_source=stoddgroup&utm_medium=website&utm_campaign=book_call&booking_source=stoddgroup.com`. Do not vary the UTM params per article — a single `utm_campaign=book_call` is the site-wide standard.
 - **FAQ section — REQUIRED, not optional.** End the body with an `<h2>Frequently Asked Questions</h2>` block containing **3–5 Q&A pairs**. Use the real "People Also Ask" question phrasing you captured above (exact natural-language wording — don't rephrase them into blog-voice titles). Format each as an `<h3>` question + 1–2 short paragraph answer. This single section captures long-tail SERP real estate and PAA slots, and feeds the FAQPage schema in STEP 3.
+- **Course CTA — REQUIRED when the topic pairs with a live course.** Stodd Group runs two free courses on `learn.stoddgroup.com`; a visitor creates one free account there to unlock both. Pick ONE course based on the article's primary tag (or the `Course pairing` field from the monthly researcher when present):
+  - `first-time-buyers`, `buying`, `financing` → **How to Buy Your First Home in Utah** → `https://learn.stoddgroup.com/courses/offers/2d44769f-6712-4673-8ab9-0cecd263e015`
+  - `house-hacking` → **House Hacking in Utah: Live for Less** → `https://learn.stoddgroup.com/courses/offers/accdf870-7bab-467c-9d80-a903cad78b07`
+  - `investing` with house-hacking subject matter → use the House Hacking course
+  - `selling`, `neighborhoods`, `relocation`, `market-updates`, `home-prep`, or `investing` without a clear course fit → skip the course block; instead work a single contextual mention of `learn.stoddgroup.com` ("more free Utah courses are being added at <a>learn.stoddgroup.com</a>") into a body paragraph that already touches on learning or next steps.
+  Drop the canonical HTML snippet from the **Course CTA snippets** section below into the body `BODY_HTML` immediately above the `<h2>Frequently Asked Questions</h2>` block. Do NOT duplicate it in the template's `Ready to Take Action?` band — that band stays as the universal strategy-call CTA, untouched. Only one course block per article, ever.
 - Clear takeaway at the end — what should the reader do next
 
 **Required exclusions:**
 - No `<h1>` in body HTML (template renders it from the topic title)
 - No hero image, author bio card, "Ready to Take Action?" CTA band, or disclaimer paragraph in body (the template already includes the static Jocelyn Stoddard bio card right after your body content, a standard disclaimer paragraph after the bio, and the CTA band after the article closes — don't duplicate any of them).
+
+**Course CTA snippets** — copy-paste one of these into `BODY_HTML` directly above the Frequently Asked Questions H2. Uses inline styles (Tailwind utilities are purged — don't substitute class-based markup). Change nothing except what the course requires; the account-creation line and the `learn.stoddgroup.com` link stay as written so every article points visitors at the learning center consistently.
+
+**How to Buy Your First Home in Utah** (for `first-time-buyers` / `buying` / `financing`):
+
+```html
+<div style="background:rgba(188,217,217,0.3);border-radius:1rem;padding:2rem 1.5rem;margin:2.5rem 0;not-prose">
+<p style="color:#e8a87c;font-weight:600;font-size:0.75rem;text-transform:uppercase;letter-spacing:0.08em;margin:0 0 0.5rem 0">Free Course</p>
+<h3 style="font-size:1.5rem;font-weight:700;margin:0 0 0.75rem 0;color:#1f2937">How to Buy Your First Home in Utah</h3>
+<p style="color:#4b5563;line-height:1.65;margin:0 0 1.25rem 0">The full Utah buying process at your own pace — rent vs. buy, loan types, Utah down-payment programs, pre-approval, offers, earnest money, contract deadlines, and a 90-day plan. Create a free <a href="https://learn.stoddgroup.com" target="_blank" rel="noopener" style="color:#1b3234;font-weight:600;text-decoration:underline">learn.stoddgroup.com</a> account to unlock this course and every new one we publish.</p>
+<a href="https://learn.stoddgroup.com/courses/offers/2d44769f-6712-4673-8ab9-0cecd263e015" target="_blank" rel="noopener" style="display:inline-block;background:#1b3234;color:#fff;padding:0.75rem 1.5rem;border-radius:0.5rem;font-weight:600;text-decoration:none">Start the Free Course →</a>
+</div>
+```
+
+**House Hacking in Utah: Live for Less** (for `house-hacking` and house-hacking-flavored `investing` topics):
+
+```html
+<div style="background:rgba(188,217,217,0.3);border-radius:1rem;padding:2rem 1.5rem;margin:2.5rem 0;not-prose">
+<p style="color:#e8a87c;font-weight:600;font-size:0.75rem;text-transform:uppercase;letter-spacing:0.08em;margin:0 0 0.5rem 0">Free Course</p>
+<h3 style="font-size:1.5rem;font-weight:700;margin:0 0 0.75rem 0;color:#1f2937">House Hacking in Utah: Live for Less</h3>
+<p style="color:#4b5563;line-height:1.65;margin:0 0 1.25rem 0">Walk through the four Utah house-hacking strategies, the loans that fit, the Utah rules that make or break a deal, how to run the numbers with the free House Hack Calculator, and a 12-month plan from renting to owning. Create a free <a href="https://learn.stoddgroup.com" target="_blank" rel="noopener" style="color:#1b3234;font-weight:600;text-decoration:underline">learn.stoddgroup.com</a> account to unlock this course and every new one we publish.</p>
+<a href="https://learn.stoddgroup.com/courses/offers/accdf870-7bab-467c-9d80-a903cad78b07" target="_blank" rel="noopener" style="display:inline-block;background:#1b3234;color:#fff;padding:0.75rem 1.5rem;border-radius:0.5rem;font-weight:600;text-decoration:none">Start the Free Course →</a>
+</div>
+```
+
+**No-course-fit fallback** — when the primary tag doesn't map to either course (`selling`, `neighborhoods`, `relocation`, `market-updates`, `home-prep`, or non-house-hacking `investing`), skip the block entirely and instead work a single contextual sentence into a nearby body paragraph:
+
+> More free Utah real estate courses are being added at <a href="https://learn.stoddgroup.com" target="_blank" rel="noopener">learn.stoddgroup.com</a>.
 
 ### STEP 3 — Build the article files (silent)
 
